@@ -1,0 +1,6 @@
+# Satir sonlari repoda LF; Windows'ta calisirken Git CRLF'ye cevirebilir.
+* text=auto eol=lf
+*.ipynb text eol=lf
+*.png binary
+*.jpg binary
+*.pt binary

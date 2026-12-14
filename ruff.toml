@@ -1,0 +1,11 @@
+# İki projenin ortak denetim ayarları: ruff check .
+line-length = 120
+src = ["detection/src", "recognition/src"]
+
+[lint]
+select = ["E", "F", "I", "W"]
+# E731: değişkene atanmış lambda (detection/src'de 3 yer, bilerek bırakıldı)
+ignore = ["E731"]
+
+[lint.per-file-ignores]
+"*.ipynb" = ["E402"]

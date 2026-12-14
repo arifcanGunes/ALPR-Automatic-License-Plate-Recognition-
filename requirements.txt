@@ -1,0 +1,3 @@
+# İki projenin gereksinimleri
+-r detection/requirements.txt
+-r recognition/requirements.txt

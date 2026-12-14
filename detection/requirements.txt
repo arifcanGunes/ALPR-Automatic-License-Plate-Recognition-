@@ -1,0 +1,5 @@
+# Model 1 (plaka tespiti). Colab'da hepsi kurulu gelir.
+torch>=2.3          # torch.amp.GradScaler("cuda") API'si
+numpy>=1.24
+pillow>=10.0
+matplotlib>=3.7     # yalniz cizim ve notebook'lar icin

@@ -1,0 +1,11 @@
+# Model 2 (recognition): eğitim, değerlendirme ve notebook'lar
+torch>=2.3
+numpy>=1.24
+opencv-python-headless>=4.8
+pillow>=10.1
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.65
+
+# notebook'ları yerelde çalıştırmak için
+jupyter
