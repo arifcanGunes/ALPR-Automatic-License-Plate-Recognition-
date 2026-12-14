@@ -75,7 +75,7 @@ değişkenleriyle değiştirilebilir: Model 1 için `ALPR_*`, Model 2 için `OCR
 | `recognition_stage2_final.pt` | Model 2, `runs/stage2_final/last.pt` (son epoch) | `recognition/weights/stage2_final.pt` | ~8 MB |
 
 ```bash
-REL=https://github.com/<kullanici-adi>/turkish-alpr/releases/download/v1.0
+REL=https://github.com/arifcanGunes/turkish-alpr/releases/download/v1.0
 mkdir -p detection/weights/v33_C recognition/weights
 curl -L -o detection/weights/v33_C/best.pt   $REL/detection_v33_C_best.pt
 curl -L -o recognition/weights/stage2_final.pt $REL/recognition_stage2_final.pt
